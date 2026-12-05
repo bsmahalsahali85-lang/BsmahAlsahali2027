@@ -1,0 +1,36 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+phase1-custom-mvc/config/database.php
+*.sqlite
+*.sqlite-journal
+
+# PHP / Laravel
+phase2-laravel/vendor/
+phase2-laravel/node_modules/
+phase2-laravel/storage/logs/*
+phase2-laravel/storage/framework/cache/*
+phase2-laravel/storage/framework/sessions/*
+phase2-laravel/storage/framework/views/*
+phase2-laravel/bootstrap/cache/*.php
+!phase2-laravel/storage/logs/.gitignore
+!phase2-laravel/storage/framework/cache/.gitignore
+!phase2-laravel/storage/framework/sessions/.gitignore
+!phase2-laravel/storage/framework/views/.gitignore
+
+# Uploaded covers (keep folder, ignore files)
+phase2-laravel/storage/app/public/covers/*
+!phase2-laravel/storage/app/public/covers/.gitkeep
+
+# Local recordings (large); keep instructions only
+docs/*.mp4
+docs/*.mov
+docs/*.webm
